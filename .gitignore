@@ -1,0 +1,5 @@
+release*/
+v2-tests-bin/
+samples/
+*.exe
+*.msi
